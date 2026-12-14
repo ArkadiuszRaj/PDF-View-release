@@ -104,10 +104,10 @@ tint, the fill rule is even-odd.
 
 ## Licence
 
-Copyright © 2026 Arkadiusz Raj (hijax_pl).
-
-GPL-3.0 (`LICENSE`); PDF.js is Apache-2.0, pdf-lib, fontkit and jsPDF MIT. DejaVu Sans is
-under the Bitstream Vera / DejaVu licence.
+Copyright © 2024–2026 Arkadiusz Raj. Freeware: free to use, also commercially, and to pass on
+unmodified; no warranty. The full text: [LICENSE](LICENSE); the components of other authors in
+a package and their licences (PDF.js is Apache-2.0, pdf-lib, fontkit and jsPDF MIT, DejaVu Sans
+under the Bitstream Vera / DejaVu licence): its THIRD-PARTY-NOTICES.
 
 
 The shared code of the window (`src/view-shell/shell/`) and of the update
