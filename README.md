@@ -26,7 +26,7 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/PDF-Vie
 | Windows, portable | `pdf-viewer-<version>-win64.zip` | unzip anywhere, run `pdf-viewer.exe` |
 | Debian, Ubuntu | `pdf-viewer_<version>_amd64.deb` | `sudo apt install ./pdf-viewer_<version>_amd64.deb`; the menu entry, `pdf-viewer` on the command line |
 | any Linux | `pdf-viewer-<version>-x86_64.AppImage` | `chmod +x` and run it |
-| macOS (Apple silicon) | `pdf-viewer-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
+| macOS (Apple silicon) | `pdf-viewer-<version>-macos-arm64.zip` | PDF View.app: drag it into Applications; not signed by Apple, so the first time System Settings › Privacy & Security › Open Anyway. For the Terminal: `…-macos-arm64.tar.gz` with `./install.sh` |
 
 The manual as PDF:
 [PDF-View-manual.pdf](https://github.com/ArkadiuszRaj/PDF-View-release/releases/latest/download/PDF-View-manual.pdf),
@@ -94,7 +94,7 @@ docs/podrecznik.md).
   is under it), revision cloud and text, in six colours or any other and three widths;
   comments and done ticks in **Notes**; export / import as `.markup.json`. It is saved as you
   go next to the file (`plan.pdf.markup.json`), or, for a file opened from the page or in a
-  folder that cannot be written, in the data folder under the SHA-256 of the file
+  folder that cannot be written, in the data folder under the content hash for uploads or the content and path hashes for read-only files
   (`~/.local/share/pdf-viewer/markup/`, Windows `%APPDATA%\pdf-viewer\markup\`); the file
   itself is never changed. The shown layers are kept the same way
 - **Save as PDF or print…** (Ctrl+P): **the document's own pages** with the markup drawn over
